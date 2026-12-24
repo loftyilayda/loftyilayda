@@ -18,10 +18,10 @@ Computer Programming graduate with practical experience in frontend development,
 
 ## Featured project
 
-**[Python Website Auditor](https://github.com/loftyilayda/python-website-auditor)** — AI-assisted portfolio CLI for source-based website reviews, with JSON/Markdown/HTML reports, an offline demo and 27 automated tests.
+**[Python Website Auditor](https://github.com/loftyilayda/python-website-auditor)** — AI-assisted portfolio CLI for source-based website reviews, with JSON/Markdown/HTML reports, an offline demo and 46 automated tests and security hardening, with CI verification on Python 3.10, 3.12 and 3.13.
 
 ## Currently exploring
 
 AI integration, backend development, automation and system design.
 
-[LinkedIn](https://www.linkedin.com/in/cilyd)
+[Personal portfolio](https://ilaydacelik.pages.dev/) · [LinkedIn](https://www.linkedin.com/in/cilyd) · [Freelancer](https://www.freelancer.com/u/loftyilyy)
