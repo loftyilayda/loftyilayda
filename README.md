@@ -16,6 +16,10 @@ Computer Programming graduate with practical experience in frontend development,
 - Built a corporate information security project using React and SharePoint.
 - Developed a Spotify smart-mix project using Python and API integration.
 
+## Featured project
+
+**[Python Website Auditor](https://github.com/loftyilayda/python-website-auditor)** — AI-assisted portfolio CLI for source-based website reviews, with JSON/Markdown/HTML reports, an offline demo and 27 automated tests.
+
 ## Currently exploring
 
 AI integration, backend development, automation and system design.
