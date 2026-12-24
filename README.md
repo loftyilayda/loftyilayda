@@ -1,21 +1,23 @@
-<h1 align="center">Hi 👋, I'm Ilayda</h1>
-<h3 align="center">A passionate frontend developer from Turkey</h3>
+# Hi, I'm İlayda Çelik 👋
 
-- 🌱 I’m currently learning **C++,Python**
+**Software Developer | AI & Automation | Technical SEO**
 
-- 📫 How to reach me **c.ilyd19@gmail.com**
-<img align="right" alt="Coding" width="400" src="https://media.tenor.com/rePDfDWO3XoAAAAd/hacking.gif">
+Computer Programming graduate with practical experience in frontend development, data automation, digital systems and technical SEO. I enjoy turning real business problems into efficient, maintainable software solutions.
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/cilyd" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="cilyd" height="30" width="40" /></a>
-<a href="https://instagram.com/c.ilyd" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="c.ilyd" height="30" width="40" /></a>
-</p>
+## What I work with
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
+- Python · JavaScript · HTML · CSS · SQL
+- React · SharePoint · WordPress
+- APIs · Data Automation · Technical SEO
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=loftyilayda&show_icons=true&locale=en" alt="loftyilayda" /></p>
+## Selected experience
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=loftyilayda&" alt="loftyilayda" /></p>
+- Developed a Python-based healthcare data automation workflow processing approximately 11,000 records.
+- Built a corporate information security project using React and SharePoint.
+- Developed a Spotify smart-mix project using Python and API integration.
 
+## Currently exploring
+
+AI integration, backend development, automation and system design.
+
+[LinkedIn](https://www.linkedin.com/in/cilyd)
